@@ -2,32 +2,50 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
+   --background: 27 27 27; /* Changed from 20 to 27 */
+    --foreground: 225 225 225; /* Changed from 255 to 225 */
+    --muted: 115 115 115; /* Changed from 100 to 115 */
+    --accent: 254 254 91;
+    /* Keep this bright yellow */
   }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
-}
+
 
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .pause {
+    animation-play-state: paused;
   }
+
+  .custom-bg {
+    @apply bg-background/50 border border-accent/50 backdrop-blur-[6px] shadow-glass-inset hover:shadow-glass-sm;
+  }
+}
+
+
+@keyframes move {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(100px, 100px);
+  }
+}
+
+html, body {
+  background: rgb(var(--background)) !important;
+  opacity: 1 !important;
+}
+
+/* Autofill fix for input fields */
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  background-color: transparent !important;
+  -webkit-box-shadow: 0 0 0px 1000px rgba(27,27,27,0.5) inset !important; /* simulates bg-background/50 */
+  -webkit-text-fill-color: rgb(var(--foreground)) !important;
+  transition: background-color 9999s ease-in-out 0s; /* avoid flash */
 }

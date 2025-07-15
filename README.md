@@ -1,48 +1,69 @@
-# Next.js Creative Portfolio Tutorial: Build Amazing Portfolio Website with Next.js, Three.js, and Tailwind CSS 🔥
+# 🧙‍♂️ Priyanshu Singh's 3D Magical Portfolio
 
-![GitHub stars](https://img.shields.io/github/stars/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files?style=social&logo=ApacheSpark&label=Stars)&nbsp;&nbsp;
-![GitHub forks](https://img.shields.io/github/forks/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files?style=social&logo=KashFlow&maxAge=3600)&nbsp;&nbsp;
-![Github Followers](https://img.shields.io/github/followers/codebucks27.svg?style=social&label=Follow)&nbsp;&nbsp;<br />
+Welcome to my personal 3D developer portfolio — a visually captivating experience that blends creative storytelling with powerful technology. This site is built using cutting-edge tools like **Next.js**, **Three.js**, and **TailwindCSS**, designed to reflect not only my skills but also my passion for imaginative design.
 
-This repository contains **starter code** for Next.js Creative Portfolio website built using Next.js and Three.js. <br />
-
-For Demo checkout following link👇: <br />
-[Nextjs Creative Portfolio Website Demo](https://next-js-creative-portfolio-website.vercel.app/) <br />
-
-Final Code👇: <br />
-➡ Link 💚: [Nextjs Creative Portfolio Website Final Code](https://github.com/codebucks27/Next.js-Creative-Portfolio-Website) <br />
-<!--- ➡ Link 2💚(If you want to support): [Nextjs Creative Portfolio Website Final Code](https://codebucks.gumroad.com/l/ypzlu) <br /> --->
-
-If you want to learn how to create it please follow below tutorial👇: <br />
-➡ Tutorial Link 💚: [Personal Portfolio Website with Next.js, Three.js & Tailwind CSS Tutorial](https://youtu.be/T5t46vuW8fo) 
-[![YouTube Video Views](https://img.shields.io/youtube/views/T5t46vuW8fo
-)](https://youtu.be/T5t46vuW8fo) <br />
-
-💚 Checkout my personal website [DevDreaming](https://devdreaming.com) <br />
+This project was inspired by a fantasy-themed concept and customized to showcase **my own projects**, **experience**, and **skills** — making it a unique digital resume.
 
 ---
-# ⭐DO NOT FORGET TO STAR THIS REPO⭐
+
+## ✨ Features
+
+- 🧑‍💻 Interactive 3D models (Hat, Wizard, etc.) rendered with `react-three-fiber`
+- 🌠 Animated fireflies creating a magical ambience across all pages
+- 🧭 Circular navigation menu with hover/click interactions
+- 📱 Fully responsive design
+- 🎨 Personalized theme with Electric Teal and Fiery Coral color palette
+
 ---
 
-## Images of The Portfolio Website:
+## 🚀 Tech Stack
 
-#### Home
-![Nextjs Creative Portfolio Website](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Home-desktop.png)
+- ⚙️ **Next.js** – App router, SSR/SSG
+- 🎨 **Tailwind CSS** – Utility-first styling
+- 💫 **Framer Motion** – Smooth UI animations
+- 🌐 **Three.js / React Three Fiber** – 3D rendering and animations
+- 📦 **GLTF / Drei** – Lightweight 3D model loading
+- 🧠 **React Hooks** – Custom hooks for responsiveness & effects
 
-#### About
-![Nextjs Creative Portfolio Website About Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/About-desktop-full.png)
+---
 
-#### Projects
-![Next.js Creative Portfolio Website Projects Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Projects-desktop.png)
+## 🧪 Customization Highlights
 
-#### Contact
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Contact-desktop.png)
+| Feature              | Customization                                 |
+|----------------------|-----------------------------------------------|
+| 🔷 Primary Accent     | `#0FF0B3` Electric Teal                        |
+| 🔥 Projects Accent    | `#FF6B6B` Fiery Coral                         |
+| 🌌 Backgrounds        | Unique backgrounds per page (About, Projects)|
+| 🧚‍♂️ Fireflies         | Canvas-based ambient animation                |
+| 📜 Text & Titles      | Personalized info, headings & bio            |
+| 🎩 3D Hat / Wizard    | Modeled + positioned to avoid clipping       |
 
-#### Mobile Version
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Home-mobile.png)
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/About-mobile.png)
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Projects-mobile.png)
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Contact-mobile.png)
+---
+
+## 📁 Project Structure
+
+src/
+├── app/ # Page routes (home, about, projects, contact)
+├── components/ # Reusable UI components (Navbar, Fireflies, etc.)
+├── models/ # 3D GLTF model wrappers
+├── public/ # Static assets (images, models)
+└── styles/ # Global CSS
+
+## 🌐 Live Demo
+
+🚧 **Coming Soon...** (to be deployed on [Vercel](https://vercel.com) or [Netlify](https://netlify.com))
+
+---
+
+## 🙋‍♂️ About Me
+
+I’m **Priyanshu Singh**, a passionate full-stack developer who loves blending art with engineering. This portfolio represents not just my coding skills, but my vision to create immersive digital experiences.
+
+- 🌍 [LinkedIn](https://linkedin.com/in/priyanshusingh8750)
+- 🐱 [GitHub](https://github.com/PriyanshuSingh8750)
+
+---
+
 
 ## Resources Used in This Project
 
@@ -80,20 +101,21 @@ If you want to learn how to create it please follow below tutorial👇: <br />
 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
 
-First, install the dependencies and run the development server:
+## 📥 Installation & Run Locally (for devs)
 
 ```bash
-npm run install # to install all dependencies
-
+git clone https://github.com/yourusername/your-repo-name.git
+cd your-repo-name
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+📝 License & Credits
+This project is built for educational and personal portfolio use only.
+
+The core structure was inspired by the CodeBucks Creative Portfolio Tutorial.
+
+All 3D models, images, audio, and third-party libraries are used under their respective Creative Commons licenses or free-use terms as linked above.
+
+✍️ I have personally fixed bugs, customized layouts, restructured components, added animation, refined responsiveness, and inserted my own professional content to make this project uniquely mine.

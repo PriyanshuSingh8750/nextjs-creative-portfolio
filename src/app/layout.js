@@ -1,7 +1,13 @@
 import { Inter } from "next/font/google";
 import "./globals.css";
+import clsx from 'clsx';
+import FireFliesBackground from "@/components/FireFliesBackground";
+import Sound from "@/components/sound";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ 
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
 
 export const metadata = {
   title: "Create Next App",
@@ -11,7 +17,21 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={clsx(inter.variable, "bg-background text-foreground font-inter")}>
+        
+        {/* Fireflies always globally rendered */}
+        <div className="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none">
+          <FireFliesBackground />
+        </div>
+
+        {/* Main page content */}
+        <div className="relative z-0">
+          {children}
+        </div>
+
+        <Sound />
+        <div id="my-modal" />
+      </body>
     </html>
   );
 }
