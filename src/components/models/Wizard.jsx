@@ -1,26 +1,26 @@
 "use client"
+
 import React, { useRef } from 'react'
 import { useGLTF } from '@react-three/drei'
 import { useFrame } from '@react-three/fiber'
 
-export  default function Wizard(props) {
+export default function Wizard(props) {
   const { nodes, materials } = useGLTF('/models/wizard-transformed.glb')
+  const modelRef = useRef()
 
-
-    const modelRef = useRef()
-   
-    useFrame((state, delta, xrFrame) => {
-        // console.log(state.clock)
-        modelRef.current.position.y = -1.5 + Math.sin(state.clock.elapsedTime) * 0.15;
-
-    })
+  useFrame((state, delta, xrFrame) => {
+    // console.log(state.clock)
+    modelRef.current.position.y = -0.25 + Math.sin(state.clock.elapsedTime * 0.7) * 0.05;
+  })
 
   return (
-    <group {...props} dispose={null}
-    ref={modelRef}
-    position={[0,-1.5,0]}
-    scale={[0.06,0.06,0.06]}
-    rotation={[0.25,0,0]}
+    <group 
+     {...props}
+      dispose={null}
+      ref={modelRef}
+      position={[0, -0.4, 0]}
+      scale={[0.01, 0.01, 0.01]} // Use the scale from the demo
+      rotation={[0.3, 0, 0]}
     >
       <mesh
         castShadow

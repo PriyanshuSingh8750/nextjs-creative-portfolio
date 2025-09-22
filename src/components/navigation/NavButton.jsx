@@ -1,3 +1,4 @@
+'use client'
 import React from 'react'
 import Link from 'next/link'
 import { Home, User, Github, Linkedin, Palette, Phone, X, Notebook } from 'lucide-react';

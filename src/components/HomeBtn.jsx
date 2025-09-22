@@ -11,7 +11,7 @@ const HomeBtn = () => {
          
          initial={{scale:0}}
          animate={{scale:1}}
-         transition={{delay:1}}
+         transition={{delay:1}}     
 
          href={"/"}
                 target={"_self"}

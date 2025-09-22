@@ -1,7 +1,7 @@
 'use client';
 import Image from "next/image";
 import bg from "../../../../public/background/about-background.png";
-import RenderModel from "@/components/RenderModel";
+import RenderModelCanvas from "@/components/RenderModelCanvas";
 import AboutDetails from "@/components/about";
 import dynamic from "next/dynamic";
 
@@ -21,9 +21,9 @@ export default function AboutPage() {
 
       {/* Hat Model Section */}
       <div className="w-full h-screen absolute top-0 left-0 z-10 flex items-center justify-center pointer-events-none">
-        <RenderModel>
+        <RenderModelCanvas>
           <HatModel />
-        </RenderModel>
+        </RenderModelCanvas>
       </div>
 
 

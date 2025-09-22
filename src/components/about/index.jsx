@@ -1,3 +1,4 @@
+"use client"
 import React from 'react'
 // import ItemLayout from "./ItemLayout";
 import { motion } from 'framer-motion';

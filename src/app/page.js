@@ -1,27 +1,54 @@
+// src/app/page.js
+'use client'
+
+import dynamic from 'next/dynamic'
 import Image from "next/image";
 import bg from "../../public/background/home-background.png";
-import RenderModel from "@/components/RenderModel";
-import Navigation from "@/components/navigation";
-import WizardClientWrapper from '@/components/WizardClientWrapper';
+import FireFliesBackground from "@/components/FireFliesBackground";
+import Sound from "@/components/sound";
+import ResponsiveComponent from '@/components/ResponsiveComponent';
+import Navigation from '@/components/navigation';
+
+// Dynamically import the RenderModelCanvas component with SSR disabled
+const RenderModelCanvas = dynamic(() => import('@/components/RenderModelCanvas'), {
+  ssr: false,
+  loading: () => (
+    <div className="text-white w-full h-screen flex items-center justify-center bg-black">
+      Initializing 3D engine...
+    </div>
+  ),
+});
+
+const WizardClientWrapper = dynamic(() => import('@/components/WizardClientWrapper'), {
+  ssr: false
+});
 
 export default function Home() {
   return (
-    <main className="relative w-screen h-screen overflow-hidden">
-      <Image 
-        priority 
-        sizes="100vw" 
-        src={bg} 
-        alt="background-image" 
-        fill 
-        className="w-full h-full object-cover object-center opacity-50 z-0"
+    <main className="flex min-h-screen flex-col items-center justify-between relative overflow-hidden">
+      <Image
+        priority
+        sizes="100vw"
+        src={bg}
+        alt="background-image"
+        fill
+        className="-z-50 w-full h-full object-cover object-center opacity-50"
       />
-      
-      <div className="absolute inset-0 flex flex-col items-center justify-center z-10">
+
+      <div className="w-full h-screen">
         <Navigation />
-        <RenderModel>
-          <WizardClientWrapper />
-        </RenderModel>
+        <RenderModelCanvas>
+          <ResponsiveComponent>
+              {({ size }) => {
+                return <WizardClientWrapper />;
+              }}
+          </ResponsiveComponent>
+        </RenderModelCanvas>
       </div>
+
+      <FireFliesBackground />
+      <Sound />
+      
     </main>
   );
 }

@@ -3,7 +3,7 @@ import Image from "next/image";
 import bg from "../../../../public/background/projects-background.png"
 import ProjectList from "@/components/projects";
 import {projectsData} from "../../data";
-import RenderModel from "@/components/RenderModel";
+import RenderModelCanvas from "@/components/RenderModelCanvas";
 // import Staff from "@/components/models/Staff";
 import dynamic from "next/dynamic";
 
@@ -21,9 +21,9 @@ export default function Home() {
       -translate-x-1/2 lg:translate-x-0 -z-10
       left-1/2
       lg:-left-20 h-screen">
-     <RenderModel>
+     <RenderModelCanvas>
         <Staff/>
-      </RenderModel>
+      </RenderModelCanvas>
       </div>
     </>
   );
